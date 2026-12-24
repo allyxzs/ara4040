@@ -1,0 +1,7 @@
+name: ara4040
+version: 1.0.0
+description: ARA 4040 Planner Family Reunion celebration agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
